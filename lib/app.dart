@@ -1,5 +1,5 @@
 import 'package:flutter/material.dart';
-import 'presentation/pages/drawer/home_page1.dart';
+import 'presentation/pages/atividades/home_page2.dart';
 
 class MyApp extends StatelessWidget {
   const MyApp({super.key});
@@ -14,7 +14,7 @@ class MyApp extends StatelessWidget {
         colorScheme: .fromSeed(seedColor: Colors.deepPurple),
       useMaterial3: true
       ),
-      home: const HomePage(),
+      home: const HomePage2(),
     );
   }
 }
